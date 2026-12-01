@@ -1,7 +1,6 @@
 <!-- ============================================================
      GitHub Profile README — Hrushikesh Kashinath Koli
      Palette: bg #0D1117 · accent #58A6FF · secondary #2EA8A0 · text #C9D1D9
-     Placeholders to replace are marked with  <<< EDIT
      ============================================================ -->
 
 <div align="center">
@@ -14,7 +13,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/"><img src="https://www.linkedin.com/in/hrushikeshkk/" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/hrushikeshkk/"><img src="https://img.shields.io/badge/LinkedIn-Hrushikesh_Koli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hrushikeshkkoli@gmail.com"><img src="https://img.shields.io/badge/Email-hrushikeshkkoli%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Location-Nipani%2C_Karnataka-30363D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 
@@ -67,16 +66,13 @@ I'm actively building depth in these. They are not yet part of my core skill set
 
 <table>
   <tr>
-  </tr>
-  <tr>
-    <td colspan="2" valign="top">
+    <td valign="top">
       <h3>Secure Steganography Tool</h3>
       <sub><code>Python</code> · <code>AES</code> · <code>Tkinter</code> · <code>Image Steganography</code> · <code>Audio Steganography</code></sub>
       <br/><br/>
       A Python tool that combines AES encryption with image and audio data hiding. Includes a Tkinter GUI for secure embedding and extraction, built on modular encryption, decryption and steganographic pipelines.
       <br/><br/>
       <a href="https://github.com/Hrushikk/StegoHub"><b>View repository →</b></a>
-      <!-- <<< EDIT: replace REPO-NAME-STEGANOGRAPHY -->
     </td>
   </tr>
 </table>
@@ -95,20 +91,20 @@ RV College of Engineering, Bangalore · Graduating 2026
 
 <br/>
 
-## GitHub Statistics
+## GitHub Activity
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Hrushikk&show_icons=true&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&icon_color=2EA8A0&text_color=C9D1D9" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Hrushikk&layout=compact&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=58A6FF&text_color=C9D1D9" alt="Most used languages" />
-
-<br/>
-
 <img src="https://streak-stats.demolab.com/?user=Hrushikk&theme=github-dark&hide_border=true&background=0D1117&ring=58A6FF&fire=2EA8A0&currStreakLabel=58A6FF" alt="Contribution streak" />
 
-<br/>
+<br/><br/>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Hrushikk&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=FFFFFF&area=true&area_color=1F6FEB&hide_border=true" alt="Contribution graph" />
+<img width="95%" src="https://ghchart.rshah.org/1F6FEB/Hrushikk" alt="Contribution graph" />
+
+<br/><br/>
+
+<a href="https://github.com/Hrushikk?tab=repositories"><img src="https://img.shields.io/github/followers/Hrushikk?style=for-the-badge&logo=github&logoColor=white&label=Followers&labelColor=0D1117&color=1F6FEB" alt="GitHub followers" /></a>
+<a href="https://github.com/Hrushikk/StegoHub"><img src="https://img.shields.io/github/languages/top/Hrushikk/StegoHub?style=for-the-badge&logo=python&logoColor=white&label=StegoHub&labelColor=0D1117&color=2EA8A0" alt="StegoHub top language" /></a>
 
 </div>
 
@@ -118,7 +114,7 @@ RV College of Engineering, Bangalore · Graduating 2026
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/hrushikeshkk/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:hrushikeshkkoli@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 <a href="https://github.com/Hrushikk"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" /></a>
 

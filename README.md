@@ -14,7 +14,7 @@
 
 <br/>
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/"><img src="https://img.shields.io/badge/LinkedIn-Hrushikesh_Koli-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-SLUG/"><img src="https://www.linkedin.com/in/hrushikeshkk/" alt="LinkedIn" /></a>
 <a href="mailto:hrushikeshkkoli@gmail.com"><img src="https://img.shields.io/badge/Email-hrushikeshkkoli%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 <img src="https://img.shields.io/badge/Location-Nipani%2C_Karnataka-30363D?style=for-the-badge&logo=googlemaps&logoColor=white" alt="Location" />
 
@@ -67,24 +67,6 @@ I'm actively building depth in these. They are not yet part of my core skill set
 
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>Sales Performance Dashboard</h3>
-      <sub><code>Power BI</code> · <code>DAX</code> · <code>Excel</code> · <code>Data Cleaning</code></sub>
-      <br/><br/>
-      Collected and cleaned multi-month sales datasets, then built interactive dashboards with slicers, drill-downs and DAX measures to analyze revenue, profit, customer segments and product performance. Surfaced high-performing regions and seasonal sales patterns.
-      <br/><br/>
-      <a href="https://github.com/Hrushikk/REPO-NAME-SALES-DASHBOARD"><b>View repository →</b></a>
-      <!-- <<< EDIT: replace REPO-NAME-SALES-DASHBOARD -->
-    </td>
-    <td width="50%" valign="top">
-      <h3>Retail Data EDA</h3>
-      <sub><code>Python</code> · <code>Pandas</code> · <code>NumPy</code> · <code>Matplotlib</code> · <code>Seaborn</code></sub>
-      <br/><br/>
-      Exploratory analysis of retail datasets: handled missing values and outliers, studied customer behavior, and visualized trends. Generated insights into product affinity, purchase frequency and customer segmentation.
-      <br/><br/>
-      <a href="https://github.com/Hrushikk/REPO-NAME-RETAIL-EDA"><b>View repository →</b></a>
-      <!-- <<< EDIT: replace REPO-NAME-RETAIL-EDA -->
-    </td>
   </tr>
   <tr>
     <td colspan="2" valign="top">
@@ -93,7 +75,7 @@ I'm actively building depth in these. They are not yet part of my core skill set
       <br/><br/>
       A Python tool that combines AES encryption with image and audio data hiding. Includes a Tkinter GUI for secure embedding and extraction, built on modular encryption, decryption and steganographic pipelines.
       <br/><br/>
-      <a href="https://github.com/Hrushikk/REPO-NAME-STEGANOGRAPHY"><b>View repository →</b></a>
+      <a href="https://github.com/Hrushikk/StegoHub"><b>View repository →</b></a>
       <!-- <<< EDIT: replace REPO-NAME-STEGANOGRAPHY -->
     </td>
   </tr>
